@@ -1,0 +1,60 @@
+Traceback (most recent call last):
+  File "/Users/supremo/Projects/pippina/auto_pippina.py", line 28, in <module>
+    main()
+  File "/Users/supremo/Projects/pippina/auto_pippina.py", line 19, in main
+    asyncio.run(run_once())
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/asyncio/base_events.py", line 636, in run_until_complete
+    self.run_forever()
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/asyncio/base_events.py", line 603, in run_forever
+    self._run_once()
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/asyncio/base_events.py", line 1909, in _run_once
+    handle._run()
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/asyncio/events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/supremo/Projects/pippina/auto_pippina.py", line 13, in run_once
+    await post_a_tweet_run(state=None, memory=memory)
+  File "/Users/supremo/Projects/pippina/activities/post_a_tweet.py", line 430, in run
+    bg = generate_background(tweet_text)
+  File "/Users/supremo/Projects/pippina/activities/post_a_tweet.py", line 359, in generate_background
+    res = client.images.generate(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/openai/resources/images.py", line 885, in generate
+    return self._post(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1005, in request
+    response = self._client.send(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/Users/supremo/Projects/pippina/.venv/lib/python3.10/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/ssl.py", line 1259, in recv
+    return self.read(buflen)
+  File "/Users/supremo/.pyenv/versions/3.10.12/lib/python3.10/ssl.py", line 1132, in read
+    return self._sslobj.read(len)
+KeyboardInterrupt

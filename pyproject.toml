@@ -1,11 +1,11 @@
 [project]
-name = "python-template"
+name = "pippina"
 version = "0.1.0"
-description = ""
-authors = ["Your Name <you@example.com>"]
-requires-python = ">=3.11"
+description = "AI character agent"
+authors = [{ name = "Abdullah Younis", email = "abdullah@formationzone.ae" }]
+requires-python = ">=3.10"
 dependencies = [
     "aiosqlite>=0.20.0",
     "fastapi>=0.115.5",
-    "uvicorn>=0.32.1",
+    "uvicorn>=0.32.1"
 ]
